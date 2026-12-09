@@ -1,0 +1,2 @@
+rootProject.name = "ALD Property Calculator"
+include ':app'

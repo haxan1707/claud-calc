@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ALDCalculator" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">#1a5c2a</item>
+        <item name="colorPrimaryVariant">#2e7d3a</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#f9a825</item>
+        <item name="colorOnSecondary">#000000</item>
+        <item name="android:statusBarColor">#1a5c2a</item>
+        <item name="android:navigationBarColor">#1a5c2a</item>
+        <item name="android:windowBackground">#e8f5e9</item>
+    </style>
+</resources>
