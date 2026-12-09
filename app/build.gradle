@@ -14,6 +14,17 @@ android {
         versionName "1.0"
     }
 
+    signingConfigs {
+        ald {
+            storeFile file('ald-debug.keystore')
+            storePassword 'android'
+            keyAlias 'aldkey'
+            keyPassword 'android'
+            enableV1Signing true
+            enableV2Signing true
+        }
+    }
+
     buildTypes {
         release {
             minifyEnabled false
@@ -21,6 +32,7 @@ android {
         }
         debug {
             debuggable true
+            signingConfig signingConfigs.ald
         }
     }
 
